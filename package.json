@@ -1,0 +1,43 @@
+{
+  "name": "ramo",
+  "version": "0.1.0",
+  "description": "Mapa de conversas e estudos com ChatGPT",
+  "main": "app/main.cjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "tsc --noEmit && node build.mjs",
+    "start": "npm run build && electron .",
+    "dev": "node build.mjs && electron .",
+    "package": "npm run build && node package.mjs",
+    "test:desktop": "npm run build && node test/desktop.mjs",
+    "format": "prettier --write src test *.mjs index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.2",
+    "@fontsource-variable/newsreader": "^6.0.3",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "electron": "^43.10.1",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "png-to-ico": "^3.0.2",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}

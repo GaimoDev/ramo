@@ -1,0 +1,9 @@
+node_modules/
+app/
+release/
+work/
+*.log
+*.sqlite*
+*.db*
+.env*
+*.lnk
